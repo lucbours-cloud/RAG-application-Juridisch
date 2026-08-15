@@ -1,0 +1,27 @@
+{"question": "What counts as personal data under the GDPR?", "expected_regulation": "gdpr", "expected_article": "4"}
+{"question": "Who is considered a 'processor' under the GDPR?", "expected_regulation": "gdpr", "expected_article": "4"}
+{"question": "What are the core principles for processing personal data?", "expected_regulation": "gdpr", "expected_article": "5"}
+{"question": "How long can a company keep my personal data?", "expected_regulation": "gdpr", "expected_article": "5"}
+{"question": "On what legal grounds can a company process my personal data?", "expected_regulation": "gdpr", "expected_article": "6"}
+{"question": "Can I withdraw my consent after giving it?", "expected_regulation": "gdpr", "expected_article": "7"}
+{"question": "Is it allowed to process data about someone's health?", "expected_regulation": "gdpr", "expected_article": "9"}
+{"question": "Can I ask a company to delete my personal data?", "expected_regulation": "gdpr", "expected_article": "17"}
+{"question": "What security measures must a company take to protect my data?", "expected_regulation": "gdpr", "expected_article": "32"}
+{"question": "How quickly must a company report a data breach to the authorities?", "expected_regulation": "gdpr", "expected_article": "33"}
+{"question": "What is the maximum fine for violating GDPR's core data processing principles?", "expected_regulation": "gdpr", "expected_article": "83"}
+{"question": "What is the legal definition of an AI system under the EU AI Act?", "expected_regulation": "ai_act", "expected_article": "3"}
+{"question": "What counts as a 'systemic risk' for general-purpose AI models?", "expected_regulation": "ai_act", "expected_article": "3"}
+{"question": "Is it allowed to scrape the internet to build a facial recognition database?", "expected_regulation": "ai_act", "expected_article": "5"}
+{"question": "Can a real-time facial recognition system be used by police in public spaces?", "expected_regulation": "ai_act", "expected_article": "5"}
+{"question": "When is an AI system considered high-risk?", "expected_regulation": "ai_act", "expected_article": "6"}
+{"question": "What must a provider do to manage the risks of a high-risk AI system?", "expected_regulation": "ai_act", "expected_article": "9"}
+{"question": "What information must be included in the instructions for use of a high-risk AI system?", "expected_regulation": "ai_act", "expected_article": "13"}
+{"question": "How must a high-risk AI system support human oversight?", "expected_regulation": "ai_act", "expected_article": "14"}
+{"question": "Do I have to tell people they are talking to a chatbot?", "expected_regulation": "ai_act", "expected_article": "50"}
+{"question": "Do AI-generated deepfake videos need to be labeled?", "expected_regulation": "ai_act", "expected_article": "50"}
+{"question": "What is the maximum fine for using a prohibited AI practice?", "expected_regulation": "ai_act", "expected_article": "99"}
+{"question": "What percentage of global annual turnover can a GDPR fine reach for infringing data subject rights?", "expected_regulation": "gdpr", "expected_article": "83"}
+{"question": "Within how many hours must a data breach be reported to the supervisory authority?", "expected_regulation": "gdpr", "expected_article": "33"}
+{"question": "What is the fine in EUR for non-compliance with Article 5 of the AI Act?", "expected_regulation": "ai_act", "expected_article": "99"}
+{"question": "Which Annex lists the use cases that make an AI system high-risk?", "expected_regulation": "ai_act", "expected_article": "6"}
+{"question": "What is pseudonymisation, and which GDPR article mentions it as a security measure?", "expected_regulation": "gdpr", "expected_article": "32"}

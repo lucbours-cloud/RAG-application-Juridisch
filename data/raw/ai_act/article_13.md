@@ -1,0 +1,9 @@
+# Article 13 EU AI Act — Transparency and Provision of Information to Deployers
+
+Source: Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 13.
+
+High-risk AI systems must be designed and developed in such a way as to ensure that their operation is sufficiently transparent to enable deployers to interpret a system's output and use it appropriately. High-risk AI systems must be accompanied by instructions for use in an appropriate digital format or otherwise, that include concise, complete, correct and clear information that is relevant, accessible and comprehensible to deployers.
+
+The instructions for use must contain at least: the identity and contact details of the provider; the characteristics, capabilities and limitations of performance of the high-risk AI system, including its intended purpose, the level of accuracy (including its metrics), robustness and cybersecurity against which the system has been tested and validated, and any known or foreseeable circumstances that may lead to risks to health, safety or fundamental rights; any changes to the high-risk AI system and its performance which have been pre-determined by the provider at the time of the initial conformity assessment; the human oversight measures, including the technical measures put in place to facilitate the interpretation of the outputs by deployers; the computational and hardware resources needed, the expected lifetime of the system, and any necessary maintenance and care measures; and, where relevant, a description of the mechanisms included within the system that allow deployers to properly collect, store and interpret logs.
+
+The purpose of this article is to ensure deployers understand the system well enough to use it appropriately and to comply with their own obligations under the Regulation.

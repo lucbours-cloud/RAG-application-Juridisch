@@ -1,0 +1,37 @@
+# Fase 8: de CI-gate.
+#
+# Wat gebeurt hier? Elke keer dat er code naar deze repository gepusht wordt
+# (of een pull request geopend wordt), start GitHub automatisch een schone
+# virtuele machine op, installeert onze dependencies, en draait ons
+# proefwerk (eval/ci_gate.py). Zakt de retrieval-kwaliteit onder onze
+# afgesproken ondergrens, dan markeert GitHub deze wijziging als "failing" —
+# dat voorkomt dat een kapotte wijziging per ongeluk als "klaar" gezien wordt.
+
+name: Evaluation gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Code ophalen
+        uses: actions/checkout@v4
+
+      - name: Python installeren
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Dependencies installeren
+        run: pip install -r requirements.txt
+
+      - name: Chunks opnieuw genereren
+        run: python src/chunker.py
+
+      - name: CI-gate draaien
+        run: python eval/ci_gate.py

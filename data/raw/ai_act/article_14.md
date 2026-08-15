@@ -1,0 +1,11 @@
+# Article 14 EU AI Act — Human Oversight
+
+Source: Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 14.
+
+High-risk AI systems must be designed and developed in such a way, including with appropriate human-machine interface tools, that they can be effectively overseen by natural persons during the period in which they are in use. Human oversight aims to prevent or minimise the risks to health, safety or fundamental rights that may emerge when a high-risk AI system is used in accordance with its intended purpose or under conditions of reasonably foreseeable misuse.
+
+Oversight measures must be commensurate with the risks, level of autonomy and context of use of the system. They can be built in by the provider before the system is placed on the market, or identified by the provider and implemented by the deployer.
+
+The individuals assigned to carry out human oversight must be enabled, as appropriate to the circumstances, to: properly understand the relevant capacities and limitations of the system and be able to duly monitor its operation, including in view of detecting and addressing anomalies, dysfunctions and unexpected performance; remain aware of the possible tendency of automatically relying or over-relying on the output produced by the system ("automation bias"), particularly for systems used to provide information or recommendations for decisions to be taken by natural persons; correctly interpret the system's output, taking into account available interpretation tools and methods; decide, in any particular situation, not to use the system or to otherwise disregard, override or reverse its output; and intervene in the operation of the system or interrupt it through a "stop" button or similar procedure.
+
+For high-risk AI systems used for the remote biometric identification of natural persons, no action or decision may be taken by the deployer on the basis of the identification resulting from the system unless that identification has been separately verified and confirmed by at least two natural persons with the necessary competence, training and authority — except for law enforcement and border control applications where this requirement would be disproportionate.

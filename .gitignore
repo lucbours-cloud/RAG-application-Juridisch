@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Gegenereerde bestanden — deze worden opnieuw berekend door de scripts,
+# en horen daarom niet in git (ze zijn groot, binair, en modelversie-
+# afhankelijk; chunks.jsonl blijft wel getrackt omdat dat klein, leesbaar
+# en handig is als documentatie van de pipeline-output).
+data/processed/embeddings.npy
+
+# OS
+.DS_Store
+Thumbs.db
